@@ -1,0 +1,37 @@
+# macOS and editor state
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.idea/
+.vscode/
+
+# Xcode and Swift Package build products (keep Package.resolved)
+DerivedData/
+build/
+.build/
+SourcePackages/
+.swiftpm/xcuserdata/
+*.xcarchive/
+*.dSYM/
+*.ipa
+
+# Python test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded AI weights and local model caches
+AIModels/
+*.safetensors
+*.gguf
+
+# Local credentials and signing materials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.key

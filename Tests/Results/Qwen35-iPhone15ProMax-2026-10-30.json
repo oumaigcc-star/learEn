@@ -1,0 +1,28 @@
+{
+  "answers" : [
+    {
+      "question" : "请用中文简短解释：为什么晴天天空通常是蓝色的？",
+      "reply" : "晴天天空呈现蓝色，主要是因为地球大气中的气体和微小颗粒（主要是氮气和氧气）会散射阳光。\n\n当阳光穿过大气层时，波长较短的蓝紫光更容易被散射到四面八方，而波长较长的红光和橙光则能穿透得更远。因此，我们看到的蓝天就是经过散射后的蓝光混合色。",
+      "seconds" : 7.5812900066375732
+    },
+    {
+      "question" : "一打铅笔有12支，买3打共有多少支？请用中文简短回答。",
+      "reply" : "买 3 打铅笔共有 36 支。",
+      "seconds" : 3.0159749984741211
+    },
+    {
+      "question" : "Explain what a variable is in programming in two simple English sentences.",
+      "reply" : "A variable is a special container in programming that holds data, such as numbers or letters. Its primary purpose is to store values so the program can use them later in calculations or tasks.",
+      "seconds" : 4.0137399435043335
+    }
+  ],
+  "arithmeticCheck" : true,
+  "chineseScienceCheck" : true,
+  "elapsedSeconds" : 17.182662010192871,
+  "englishProgrammingCheck" : true,
+  "machine" : "iPhone16,2",
+  "mlxPeakMemoryBytes" : 1165163570,
+  "model" : "Qwen3.5-2B-4bit",
+  "phase" : "finished",
+  "success" : true
+}

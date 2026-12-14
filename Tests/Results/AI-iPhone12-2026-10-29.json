@@ -1,0 +1,9 @@
+{
+  "elapsedSeconds" : 6.2558510303497314,
+  "machine" : "iPhone13,2",
+  "phase" : "finished",
+  "physicalMemory" : 3863904256,
+  "reply" : "Hello! How are you today?",
+  "success" : true,
+  "tier" : "experimental"
+}

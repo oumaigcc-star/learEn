@@ -1,0 +1,18 @@
+{
+  "checks" : [
+    "send while recording",
+    "send while finalizing",
+    "automatic draft fill",
+    "single consumption",
+    "edited draft",
+    "voice fallback",
+    "cancel reset",
+    "append preservation",
+    "two real local inference rounds"
+  ],
+  "finalizingSendReply" : "Hello! How are you today?",
+  "kind" : "injected-transcript-to-real-local-inference",
+  "machine" : "iPhone13,2",
+  "recordingSendReply" : "Hello! How are you today?",
+  "success" : true
+}
